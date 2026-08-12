@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional mobile car detailing services. Interior and exterior detailing at your location.">
+  <title>GLOSSLAB Auto Detailing | Mobile Car Detailing</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:#080509;color:#ffffff;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .nav{position:fixed;top:0;width:100%;z-index:10;background:rgba(8,5,9,.94);backdrop-filter:blur(10px);border-bottom:1px solid #222}
+    .nav-inner{max-width:1100px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center}
+    .logo{font-weight:800;font-size:20px;color:#fff}.logo span{color:#b56cff}.logo span{color:#b56cff}
+    .brand-logo{height:58px;width:auto;display:block;object-fit:contain;border-radius:6px}
+    @media(max-width:760px){.brand-logo{height:44px}}
+    .nav-links{display:flex;gap:22px;font-size:14px}
+    .hero{min-height:100vh;display:flex;align-items:center;padding:110px 22px 70px;background:radial-gradient(circle at 75% 35%,#35105c 0,#120d18 28%,#0b0b0b 65%)}
+    .hero-inner{max-width:1100px;margin:auto;width:100%}
+    .tag{display:inline-block;color:#c99cff;border:1px solid #7447a8;border-radius:999px;padding:7px 13px;font-size:13px;margin-bottom:20px}
+    h1{font-size:clamp(44px,8vw,78px);line-height:.98;max-width:760px;letter-spacing:-3px}
+    .hero p{max-width:600px;color:#d0c0df;font-size:18px;margin:25px 0}
+    .buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:700;border:1px solid #7447a8}
+    .btn.primary{background:#ffffff;color:#000;border-color:#ffffff}
+    .section{max-width:1100px;margin:auto;padding:85px 22px}
+    .eyebrow{color:#c3afd8;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700}
+    h2{font-size:40px;margin:8px 0 35px;letter-spacing:-1px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#120d18;border:1px solid #352343;border-radius:16px;padding:26px}
+    .card h3{font-size:23px;margin-bottom:8px}.price{font-size:30px;font-weight:800;margin:16px 0}
+    .card p,.card li{color:#c3afd8}.card ul{padding-left:18px;margin:14px 0 22px}
+    .featured{border-color:#8d61bd}
+    .included{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .item{background:#120d18;border:1px solid #352343;border-radius:12px;padding:18px}
+    .item b{display:block;margin-bottom:4px}.item span{color:#c3afd8;font-size:14px}
+    .contact{background:#120d18;border-top:1px solid #352343;border-bottom:1px solid #352343}
+    .contact-box{max-width:1100px;margin:auto;padding:70px 22px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+    form{display:grid;gap:12px}
+    input,select,textarea{width:100%;padding:14px;border-radius:9px;border:1px solid #444;background:#0a070d;color:#ffffff;font:inherit}
+    textarea{min-height:120px;resize:vertical}
+    footer{padding:30px 22px;text-align:center;color:#8d61bd;font-size:13px}
+    @media(max-width:760px){.nav-links{display:none}.cards,.contact-box,.included{grid-template-columns:1fr}h2{font-size:34px}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="logo" href="#"><img class="brand-logo" src="glosslab-logo.jpeg" alt="GLOSSLAB Auto Detailing"></a>
+      <div class="nav-links">
+        <a href="#services">Services</a><a href="#ac-service">A/C Freshness</a><a href="#dirt-scale">Dirt Level</a><a href="#included">What's Included</a><a href="#contact">Book</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="tag">MOBILE CAR DETAILING</div>
+      <h1>Make your car look and feel new again.</h1>
+      <p>Professional interior and exterior detailing brought directly to you. Quality cleaning, attention to detail, and service at your location.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#contact">Book a Detail</a>
+        <a class="btn" href="#services">View Services</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="services">
+    <div class="eyebrow">Services & Pricing</div>
+    <h2>Professional detailing at your location.</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Small Cars</h3>
+        <div class="price">From $100</div>
+        <p>Deep interior detailing for sedans, coupes and other smaller vehicles.</p>
+        <ul>
+          <li>Deep vacuum & detailed cleaning</li>
+          <li>Seats & carpets shampoo as needed</li>
+          <li>Interior plastics and panels</li>
+          <li>Windows</li>
+          <li>💨 A/C Freshness Service included</li>
+        </ul>
+        <a class="btn" href="#contact">Book Small Car</a>
+      </div>
+      <div class="card featured">
+        <h3>Large Cars & SUVs</h3>
+        <div class="price">From $130</div>
+        <p>Deep interior detailing for SUVs, trucks and larger vehicles.</p>
+        <ul>
+          <li>Deep vacuum & detailed cleaning</li>
+          <li>Seats & carpets shampoo as needed</li>
+          <li>Interior plastics and panels</li>
+          <li>Windows</li>
+          <li>💨 A/C Freshness Service included</li>
+        </ul>
+        <a class="btn primary" href="#contact">Book Large Vehicle</a>
+      </div>
+      <div class="card">
+        <h3>Exterior Detail</h3>
+        <div class="price">From $40</div>
+        <p>A clean, refreshed exterior with attention to the finish.</p>
+        <ul>
+          <li>Hand wash</li>
+          <li>Exterior wheels & tires</li>
+          <li>Windows</li>
+          <li>Additional exterior services available</li>
+        </ul>
+        <a class="btn" href="#contact">Book Exterior</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ac-service">
+    <div class="eyebrow">Included With Deep Detail</div>
+    <h2>💨 Freshen up your A/C.</h2>
+    <div class="card featured" style="max-width:850px">
+      <h3>Air Conditioning Freshness Service</h3>
+      <p style="font-size:17px;color:#d0c0df;margin:12px 0">
+        Does your car smell bad when you turn on the A/C? Our Deep Detail includes an
+        <strong style="color:#b56cff">A/C and air-vent cleaning service</strong> designed to help freshen the air coming through the vents.
+      </p>
+      <ul>
+        <li>Helps remove unpleasant odors from the air-vent area</li>
+        <li>Cleans accessible dust and buildup around the vents</li>
+        <li>Helps leave the cabin smelling fresher and cleaner</li>
+        <li><strong>Included with every Deep Detail</strong></li>
+      </ul>
+      <p style="color:#aaa;font-size:13px">This is a cleaning/freshening service and does not replace mechanical A/C repair or replacement of cabin filters or other components when needed.</p>
+    </div>
+  </section>
+
+  <section class="section" id="dirt-scale">
+    <div class="eyebrow">Quick Estimate</div>
+    <h2>How dirty is your car?</h2>
+    <p style="color:#aaa;max-width:650px;margin:-20px 0 28px">
+      Choose the level that best matches your vehicle. This gives us a quick idea of the condition before we confirm your service.
+    </p>
+    <div class="cards">
+      <div class="card"><h3>1 — Light</h3><p>Mostly clean, just needs a fresh-up and maintenance cleaning.</p></div>
+      <div class="card"><h3>2 — Moderate</h3><p>Visible dust, dirt, crumbs or stains, but nothing extreme.</p></div>
+      <div class="card"><h3>3 — Dirty</h3><p>Heavy dirt, stains, hair, spills or buildup throughout the interior.</p></div>
+      <div class="card"><h3>4 — Very Dirty</h3><p>Significant stains, grime, odors or neglected areas that need extra work.</p></div>
+      <div class="card featured"><h3>5 — Extremely Dirty</h3><p>Severe buildup, deep stains, heavy odors or a vehicle requiring extensive restoration cleaning.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="included">
+    <div class="eyebrow">What's Included</div>
+    <h2>Attention to the details that matter.</h2>
+    <div class="included">
+      <div class="item"><b>Interior surfaces</b><span>Dash, console, doors and other reachable surfaces cleaned and detailed.</span></div>
+      <div class="item"><b>Seats &amp; carpets</b><span>Cleaning or shampooing depending on the service and condition.</span></div>
+      <div class="item"><b>Windows</b><span>Interior and exterior glass cleaned for a clear finish.</span></div>
+      <div class="item"><b>Odor service</b><span>Air-conditioning/vents cleaning service available for unpleasant odors.</span></div>
+      <div class="item"><b>Exterior finish</b><span>Hand washing, decontamination and protection options available.</span></div>
+      <div class="item"><b>Mobile service</b><span>Tell us where the vehicle is located and we'll confirm availability.</span></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-box">
+      <div>
+        <div class="eyebrow">Book your service</div>
+        <h2>Ready to get your car cleaned?</h2>
+        <p style="color:#c3afd8;max-width:470px">Send your vehicle information and preferred location. We'll contact you to confirm the service, price and appointment.</p>
+      </div>
+      <form action="mailto:YOUR_EMAIL_HERE" method="post" enctype="text/plain">
+        <input name="Name" placeholder="Your name" required>
+        <input name="Phone" placeholder="Phone number" required>
+        <input name="Vehicle" placeholder="Year, make & model" required>
+        <select name="Service" required>
+          <option value="">Choose a service</option>
+          <option>Basic Detail — $65+</option>
+          <option>Deep Interior — $100+</option>
+          <option>Exterior Detail — $100+</option>
+        </select>
+        <select name="Dirt Level" required>
+          <option value="">How dirty is your car?</option>
+          <option>1 — Light</option>
+          <option>2 — Moderate</option>
+          <option>3 — Dirty</option>
+          <option>4 — Very Dirty</option>
+          <option>5 — Extremely Dirty</option>
+        </select>
+        <input name="Location" placeholder="City / service location" required>
+        <textarea name="Message" placeholder="Tell us anything important about the vehicle..."></textarea>
+        <button class="btn primary" type="submit">Request Appointment</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>© 2026 GLOSSLAB Auto Detailing · Mobile Car Detailing</footer>
+</body>
+</html>
